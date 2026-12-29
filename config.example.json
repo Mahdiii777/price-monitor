@@ -1,0 +1,8 @@
+{
+  "interval_seconds": 3600,
+  "telegram_token": "",
+  "telegram_chat_id": "",
+  "items": [
+    {"name": "Example product", "url": "https://example.com/product", "selector": ".price", "target_price": 1000000, "floor_price": 800000}
+  ]
+}
